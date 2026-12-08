@@ -1,0 +1,26 @@
+{
+    "name": "root/html",
+    "autoload": {
+        "psr-4": {
+            "Firewwdev\\App\\": "app/"
+        }
+    },
+    "authors": [
+        {
+            "name": "firewwdev"
+        }
+    ],
+    "require": {
+        "vlucas/phpdotenv": "^5.8",
+        "fireww.dev/router": "^1.0",
+        "symfony/http-client": "^8.2",
+        "nyholm/psr7": "^1.8",
+        "guzzlehttp/guzzle": "^8.6",
+        "google-gemini-php/client": "^2.8"
+    },
+    "config": {
+        "allow-plugins": {
+            "php-http/discovery": true
+        }
+    }
+}

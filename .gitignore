@@ -1,0 +1,18 @@
+# Ambiente
+.env
+.env.*
+
+# Dependências PHP
+/vendor/
+
+# Logs
+*.log
+/logs/
+
+# Cache
+/cache/
+/tmp/
+
+# IDE
+.idea/
+.vscode/
