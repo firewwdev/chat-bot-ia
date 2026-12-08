@@ -15,7 +15,12 @@
                 <h1>Atendimento IA</h1>
                 <p>Seu assistente virtual</p>
             </div>
-            <a class="online-status" href="/dashboard" style="text-decoration: none;">Dashboard</a>
+            <a class="dashboard-link" href="/dashboard">
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <path d="M4 13h6V4H4v9Zm0 7h6v-4H4v4Zm10 0h6v-9h-6v9Zm0-16v4h6V4h-6Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+                </svg>
+                <span>Dashboard</span>
+            </a>
         </header>
 
         <main class="conversation" id="conversation" aria-label="Conversa">

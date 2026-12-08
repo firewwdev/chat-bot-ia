@@ -5,6 +5,7 @@ namespace Firewwdev\App\Services;
 use Gemini;
 use Firewwdev\App\Services\IntentClassifier;
 use Firewwdev\App\Services\AiService;
+use Gemini\Requests\GenerativeModel\GenerateContentRequest;
 
 class ChatService
 {
@@ -24,12 +25,24 @@ class ChatService
 
         $intent = $this -> intentClassifier -> classify($user_question);
 
-        return match($intent) {
-            'SUPPORT' => $this -> aiService -> generate($user_question, $this -> business_prompt) -> text(),
+        $resposta = [];
+
+        match($intent) {
+            'SUPPORT' => $resposta = $this -> aiService -> generate($user_question, $this -> business_prompt),
             'OUT_OF_SCOPE' => 'Posso te ajudar apenas com assuntos relacionados ao atendimento.',
             'HUMAN' => 'Vou encaminhar você para um atendente.',
             default => 'Não consegui compreender sua solicitação.'
         };
+
+        $resposta_final = '';
+
+        foreach($resposta -> parts() as $part){
+            if($part -> text !== null && $part -> thought !== true){
+                $resposta_final .= $part -> text;
+            }
+        }
+
+        return $resposta_final;
 
     }
 

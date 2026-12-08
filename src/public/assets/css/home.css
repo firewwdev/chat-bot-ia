@@ -123,6 +123,41 @@
             content: "";
         }
 
+        .dashboard-link {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            min-height: 40px;
+            margin-left: auto;
+            padding: 0 14px;
+            border: 1px solid #e2e5fb;
+            border-radius: 12px;
+            background: linear-gradient(135deg, #f4f5ff, #f8f6ff);
+            box-shadow: 0 3px 10px rgba(80, 91, 174, 0.08);
+            color: #5e68c6;
+            font-size: 12px;
+            font-weight: 700;
+            text-decoration: none;
+            transition: transform 150ms ease, box-shadow 150ms ease, border-color 150ms ease;
+        }
+
+        .dashboard-link:hover {
+            transform: translateY(-1px);
+            border-color: #c9cef5;
+            box-shadow: 0 6px 15px rgba(80, 91, 174, 0.14);
+        }
+
+        .dashboard-link:focus-visible {
+            outline: 3px solid rgba(104, 120, 233, 0.25);
+            outline-offset: 2px;
+        }
+
+        .dashboard-link svg {
+            width: 16px;
+            height: 16px;
+        }
+
         .conversation {
             flex: 1;
             overflow-y: auto;

@@ -4,8 +4,6 @@ namespace Firewwdev\App\Services;
 
 use Gemini;
 use Gemini\Data\Content;
-use Gemini\Data\GenerationConfig;
-use Gemini\Enums\ResponseMimeType;
 
 class IntentClassifier
 {
