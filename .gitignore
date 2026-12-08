@@ -3,7 +3,7 @@
 .env.*
 
 # Dependências PHP
-/vendor/
+/src/vendor/
 
 # Logs
 *.log
